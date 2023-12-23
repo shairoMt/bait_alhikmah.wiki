@@ -1,0 +1,1 @@
+how to solve the product name issue? It influance the size of the images of products. 
